@@ -77,7 +77,7 @@ export default function App() {
         <div className="top">
           <div className="brand">
             <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.2"><path d="M8 1v14M1 8h14" /></svg>
-            <span className="brand-label">CHEETAH&nbsp;&nbsp;/&nbsp;&nbsp;RUN WILD</span>
+            <span className="brand-label">CHEETAH / RUN WILD</span>
           </div>
           <button className="info-link" id="info-link" type="button" aria-label="Open Abhi Parsana information" onClick={() => setInfoOpen(true)}>
             INFO
